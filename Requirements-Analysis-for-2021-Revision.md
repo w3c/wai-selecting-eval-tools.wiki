@@ -13,7 +13,8 @@ Existing resource:
 
 * Anyone wanting to pick evaluation tool(s): web designers, developers, QA testers, project managers.
 
-## Idea for revision &mdash; Rationale and Goals
+## Idea for Revision &mdash; Rationale and Goals
+
 The overall goal of the proposed rewrite was to make the content more human relatable. Studies in content strategy have shown that Millennial and Z-generation readers will invest more in a story than informational reading. Generation X and older users also benefit from this approach. By gearing the writing more towards a humanized tone and a storytelling approach we are more likely to engage users and therefore have them more engaged with the educational resources provided. 
 
 * Upper Section: the proposed changes to the top center around making the content already provided more relatable. By using a slightly more conversational tone and placing the emphasis on the reader we may also be able to remove some of the intimidation that newcomers or those prone to imposters syndrome (~50%+ of technology professionals) may face when looking to learn more about this topic. As much as this is about the tools, the content itself should be on the people who are using the tools. 
@@ -22,7 +23,7 @@ The overall goal of the proposed rewrite was to make the content more human rela
 
 The primary goal of all content strategy is to make the end user the hero of their own story: though the practice of this we are empowered to inspire as we educate to create more influential material. 
 
-[revision idea](https://docs.google.com/document/d/17DJ04UoaMhj6q3VQqP9q47jCseqN6QxJ_Y56kgBd73M/edit#heading=h.s3zu2tw8ef8o) _(will be put into GitHub)_
+**[Revision idea (Google doc)](https://docs.google.com/document/d/17DJ04UoaMhj6q3VQqP9q47jCseqN6QxJ_Y56kgBd73M/edit#heading=h.s3zu2tw8ef8o)** _(will be put into GitHub)_
 
 <hr>
 
